@@ -177,6 +177,9 @@ def get_archives(repo: str, version: Version) -> dict[str, tuple[str, str]]:
         if os_normalized == "macos":
             os_normalized = "darwin"
 
+        if os_normalized.startswith("wasm"):
+            continue
+
         if os_normalized not in OS or arch_normalized not in ARCH:
             raise ValueError("Unsupported plaform!", os, arch)
 
