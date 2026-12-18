@@ -13,8 +13,8 @@ from setuptools import setup
 from setuptools.command.install import install as orig_install
 
 
-HADOLINT_VERSION = "2.16.1"
-ARCHIVE_SHA256 = {'linux-arm64': ('https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-arm64', '1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e'), 'linux-x86_64': ('https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64', 'a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244'), 'darwin-arm64': ('https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-arm64', '9c04539bd0eb6306b07bb42431013ddc2099f3d3e2363449df11709008d61712'), 'darwin-x86_64': ('https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-x86_64', 'a92fe0bfefe1d4aa5082c54ad051f1e9c8b5b21f0a9cfa475867ee1cd5882672'), 'windows-x86_64': ('https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe', '5a6143afe4def7cab2d0f7deb1038171ee16095c2a020df648fdb75d541301da')}
+HADOLINT_VERSION = "2.17.0"
+ARCHIVE_SHA256 = {'linux-arm64': ('https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-arm64', '10253e832d05a2a0abeae267260d2b046517b7e6249340f55672b6eb300f6ecf'), 'linux-x86_64': ('https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64', 'f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3'), 'darwin-arm64': ('https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-arm64', 'bb33421eb8104943f62039656aeb8396a2fbc129a3f83f658217c54ca10c04f2'), 'darwin-x86_64': ('https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-x86_64', 'e72f0589bdc81a19cc83e4f5ca2f8c74be812fc6c158aacc04a3b56cfe944dc4'), 'windows-x86_64': ('https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-windows-x86_64.exe', 'c091485e4f0aff4756fb55162f47de3188e052f80dcc2faf01b456ab3bd0795a')}
 BASE_URL = "https://github.com/hadolint/hadolint/releases/download"
 PY_VERSION = "1"
 
